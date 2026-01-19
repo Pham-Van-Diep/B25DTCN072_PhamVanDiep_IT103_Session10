@@ -1,0 +1,34 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#content {
+    border: 2px solid beige;
+    display: flex;
+    /* flex-direction: row-reverse; */
+    justify-content: space-between;
+    /* align-items: flex-end; */
+    /* flex-wrap: wrap; */
+    height: 100vh;
+    /* align-content: center; */
+    gap: 20px;
+}
+
+.con1 {
+    background-color: red;
+    flex: 3;
+}
+
+.con2 {
+    background-color: tan;
+    flex: 1;
+}
+
+.con3 {
+    background-color: aquamarine;
+    flex: 1;
+    order: -1;
+}
+

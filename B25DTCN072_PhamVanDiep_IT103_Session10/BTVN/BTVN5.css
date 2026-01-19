@@ -1,0 +1,88 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Thiết lập chung cho container */
+.menu-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+}
+
+.menu-title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Flexbox cho hàng và khoảng cách giữa các card */
+.menu-row {
+    display: flex;
+    flex-wrap: wrap; /* Cho phép bẻ dòng trên màn hình hẹp */
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+/* Style cho từng card món ăn */
+.card {
+    background: #fff;
+    border-radius: 12px; /* Bo góc card */
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1); /* Đổ bóng nhẹ */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Hiệu ứng hover mượt */
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover {
+    transform: translateY(-5px); /* Card nổi lên khi hover */
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+/* Xử lý hình ảnh để không bị méo */
+.image-wrapper {
+    width: 100%;
+    height: 250px; /* Chiều cao cố định cho ảnh */
+}
+
+.image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Giữ tỷ lệ ảnh và lấp đầy khung hình */
+}
+
+.card-info {
+    padding: 15px;
+    text-align: center; /* Căn giữa tên món ăn */
+}
+
+.card-info h3 {
+    font-size: 1.1rem;
+    margin: 0 0 10px 0;
+    color: #333;
+}
+
+.price {
+    color: #b8860b;
+    font-weight: bold;
+}
+
+/* --- Phân chia tỷ lệ chiều rộng --- */
+
+/* Cột Big chiếm 60% (trừ đi khoảng cách gap) */
+.card-big {
+    flex: 0 0 calc(60% - 13.4px); 
+}
+
+/* Mỗi cột Small chiếm 20% (trừ đi khoảng cách gap) */
+.card-small {
+    flex: 0 0 calc(20% - 13.4px);
+}
+
+/* Cột hàng dưới chiếm 50% */
+.card-half {
+    flex: 0 0 calc(50% - 10px);
+}

@@ -1,0 +1,40 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.content {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    gap: 20px;
+}
+
+img {
+    border-radius: 5px;
+    height: 175px;
+    width: 250px;
+}
+
+.content_1 {
+    justify-items: center;
+    font-weight: bold;
+}
+
+.content_2 {
+    justify-items: center;
+    font-weight: bold;
+}
+
+.content_3 {
+    justify-items: center;
+    font-weight: bold;
+}
+
+.content_4 {
+    justify-items: center;
+    font-weight: bold;
+}
